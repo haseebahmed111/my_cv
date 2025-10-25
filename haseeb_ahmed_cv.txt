@@ -1,0 +1,278 @@
+HAFIZ HASEEB AHMED
+Bahawalpur | Punjab, Pakistan 63100 | +923046472005 | haseeb.ahmed1111@gmail.com
+
+OBJECTIVE
+A full-stack developer with more than five years of experience developing robust
+applications for high-volume businesses in an agile environment. A problem-
+solving team player with a can-do attitude and phenomenal communication skills.
+I have been working as a remote independent contractor with companies all over
+the globe.
+
+SKILLS
+
+Languages: Python, JavaScript, HTML5, CSS3, SQL, Java, TypeScript, C++, Bash, Shell, YAML, JSON
+Frameworks & Libraries: Django, Django REST Framework (DRF), Django Channels, React (integration experience), Bootstrap, WebSockets, Next.js, Node.js, Express.js, FastAPI, PyTorch, TensorFlow, Keras, LangChain, LlamaIndex
+Databases: PostgreSQL, MySQL, SQLite, Firebase, Redis, MongoDB, Relational database design & optimization
+Cloud & DevOps: AWS, Google Cloud, DigitalOcean; Nginx, Gunicorn, Daphne, Apache; CI/CD & deployment automation; Linux server administration, Docker, Kubernetes, Jenkins, CircleCI, Ansible
+Messaging & Realtime: RabbitMQ, WebSockets, IoT device integrations, Kafka, MQTT
+AI/LLM Data Work: Prompt engineering, model evaluation & benchmarking, dataset curation, function-calling & tool-use workflows, plugin ecosystem testing, LLM fine-tuning, model evaluation using Groq, Copilot integration, Claude prompt refinement, Cursor-assisted development, LangChain, OpenAI API, Hugging Face Transformers, Groq API, Anthropic API, Function calling design, LLM orchestration, Programming assistant development, Model evaluation for reasoning tasks, Automated dataset generation, Chat-based tool workflows, Prompt testing and refinement, AI-assisted code review
+Tools & Collaboration: Git, GitHub, Figma, Trello, Notion, Slack, Zoom, Cursor IDE, VS Code, PyCharm, JIRA, Linear, Confluence
+AI Tools & Platforms: ChatGPT, Claude, GitHub Copilot, Cursor, Groq, Hugging Face, OpenAI Playground, Claude 3, Gemini, Perplexity AI, LlamaIndex, Ollama, Anthropic API, OpenAI API, Gemini API, Perplexity API
+
+Specialized Experience:
+• Function Calling Architecture – Designed structured function-calling workflows for OpenAI and Apple model pipelines to enable dynamic reasoning and API orchestration.
+• Programming Assistant Development – Created datasets, evaluation rubrics, and prompt structures to train LLMs as real-world programming assistants.
+• Model Evaluation & Benchmarking – Built automated tools for assessing LLM reasoning, correctness, and contextual understanding across thousands of code scenarios.
+• Chat-based Tool Use & Automation – Developed multi-tool conversational frameworks combining code execution, documentation retrieval, and plugin use.
+• AI Data Pipeline Leadership – Directed full-cycle model training and QA pipelines for OpenAI, Apple, Mistral AI, and Amazon, ensuring data fidelity and scalable delivery.
+
+EXPERIENCE
+
+Python Trainer
+Amazon SWE QA (via Turing) | Remote
+January 2025 – Present
+• Played a key role in building Amazon's internal evaluation datasets for
+  testing large language models on real-world software engineering tasks.
+• Helped shape how models understand and respond to GitHub
+  Discussions by curating high-quality technical questions and answers
+  from complex repositories.
+• Consistently delivered well-structured, high-impact data that improved
+  model reasoning, accuracy, and relevance across coding and
+  documentation-based queries.
+• Contributed to one of the most important QA pipelines at Turing, working
+  closely with top experts to ensure consistency, clarity, and real-world
+  value in training data.
+• Recognized for attention to detail, quality benchmarking, and the ability
+  to improve model performance through deep understanding of developer
+  workflows and expectations.
+• Trusted to handle edge cases, difficult technical threads, and versioning
+  challenges across thousands of open-source repositories.
+
+Python Engineer
+Model Benchmarking (via Turing) | Remote
+January 2025 – May 2025
+• Engineered detailed benchmarking tasks to compare the performance of
+  different AI models on a wide range of programming and reasoning
+  challenges.
+• Crafted robust test suites, ideal answers, and performance rubrics to
+  measure model accuracy, consistency, and logical correctness.
+• Developed edge-case scenarios and failure trajectories to push model
+  limits, identifying weaknesses and enabling data-driven model iteration.
+• Played a pivotal role in refining the benchmarking pipeline and curating
+  gold-standard datasets that now serve as internal baselines at Turing.
+
+Team Lead
+Apple (via Turing) | Remote
+September 2024 – January 2025
+• Oversaw a team focused on evaluating and improving the output quality
+  of Apple's internal LLM projects, including Apple Intelligence and
+  developer tools.
+• Authored ideal responses, corrected flawed outputs, and engineered
+  nuanced test cases to guide model behavior and ensure high fidelity
+  across domains.
+• Designed expert-level QA flows that allowed rapid diagnosis and
+  correction of failure modes in model reasoning and generation.
+• Delivered model feedback and data iterations that directly contributed to
+  enhancements in Apple's AI model deployment readiness.
+
+Tech Lead
+Mistral AI (via Turing) | Remote
+May 2024 – September 2024
+• Spearheaded AI training efforts at Mistral AI as Tech Lead, focusing on
+  structured data generation, delivery, and evaluation pipelines.
+• Led cross-functional efforts to define and collect taxonomies from
+  domain researchers, enabling accurate classification and prompt
+  structuring.
+• Produced client-ready datasets, ensured timely delivery, and maintained
+  QA across all stages of the data lifecycle.
+• Played a central role in transitioning from exploratory research to
+  production-quality training datasets, bridging AI training with enterprise-
+  level delivery.
+
+Python Trainer
+OpenAI (via Turing) | Remote
+August 2022 – April 2024
+• Spearheaded the training efforts for ChatGPT at OpenAI as part of the
+  inaugural team of Python Trainers, starting in August 2022,
+  demonstrating a deep commitment to pioneering AI education and
+  development.
+• Played a key role in the training before launch phase of ChatGPT, which
+  officially went live on November 30, 2022, by providing critical training
+  inputs and user experience optimizations.
+• Designed and executed structured training flows for ChatGPT in key
+  domains such as:
+  o Super Calculator Campaigns: Authored and reviewed
+    advanced numerical reasoning prompts, edge-case failure
+    detections, and exception handling logic.
+  o Targeted Failure Modes: Built precise tasks to test ChatGPT's
+    boundaries on file handling, code execution errors, and misuse
+    prevention.
+  o Plugin Ecosystem: Developed, tested, and iterated plugin
+    interactions for diverse APIs (e.g., Klarna, Expedia, Wikipedia,
+    CoinGecko, ListenNotes, TV Maze).
+  o Multitool + Codegen Campaigns: Orchestrated training runs
+    involving complex blends of code generation, API calling, plugin
+    interactions, and document referencing.
+  o Function Calling API: Crafted structured prompts to evaluate
+    tool-augmented reasoning and correct function invocation based
+    on nuanced user intent.
+  o MyFiles + Tool Use (Late 2023): Evaluated how ChatGPT
+    interprets and reasons over uploaded documents while
+    integrating browsing and plugin tools.
+• Consistently delivered top-tier training artifacts, collaborating with
+  research and product teams to align LLM capabilities with real-world
+  application demands.
+
+Full Stack Django Developer
+Skill Evokers | Bahawalpur, Punjab, Pakistan
+May 2022 – May 2024
+• Project Leadership and Development: Spearheaded the design and
+  implementation of comprehensive web-based systems for diverse
+  organizational needs, employing Django framework to deliver high-
+  performance, scalable solutions.
+• Hospital Management System for NOH (National Orthopedic and
+  General Hospital), Bahawalpur, Pakistan: Developed a robust platform
+  to streamline hospital operations, patient management, appointment
+  scheduling, and medical records handling, significantly enhancing
+  operational efficiency and patient care services.
+• School Management Systems for Army Public School and Army
+  Junior Public School, Bahawalpur Cantt: Engineered two distinct
+  management systems to automate academic and administrative
+  processes, including student enrollment, attendance tracking, grading,
+  and staff management, facilitating improved educational delivery and
+  administrative oversight.
+• ERP Accounting System for a Firm in DHA, Bahawalpur:
+  Implemented a comprehensive ERP system tailored for accounting
+  processes, integrating financial reporting, ledger management, and
+  payroll systems to optimize financial operations and reporting accuracy.
+• HRM System for Skill Evokers: Designed and deployed a human
+  resources management system to automate HR operations, including
+  recruitment, employee data management, leave management, and
+  performance evaluations, boosting HR department efficiency and
+  employee engagement.
+• Point of Sale (POS) for Skill Evokers: Developed a user-friendly POS
+  system to streamline sales processes, inventory management, and
+  customer transactions, enhancing the retail operation's efficiency and
+  customer service quality.
+• Technical Proficiency and Impact: Demonstrated expertise in Python,
+  Django, REST APIs, and database management. Employed best
+  practices in software development, ensuring robust, secure, and intuitive
+  applications that met diverse client needs and operational requirements.
+
+Director of Technologies and People
+Boxeyi.com LLC | Remote
+May 2022 - February 2023
+• Led the initiation and management of the Xtriven app, a pioneering
+  platform designed to empower drivers by enabling them to increase
+  earnings through vehicle-based advertising, directly engaging with local
+  advertisers.
+• Enhanced team productivity and design processes by implementing and
+  integrating Figma for UI/UX design, Trello for project management, and
+  Cliq for team communication, resulting in streamlined operations and
+  improved project turnaround times.
+• Spearheaded the recruitment process, successfully interviewing and
+  hiring skilled developers to strengthen the company's technological
+  capabilities, focusing on fostering a team adept in cutting-edge web and
+  software development technologies.
+• Oversaw the deployment and integration of a robust tech stack, including
+  Django, Python 3, REST APIs, and Data Science, to support scalable
+  and efficient app development. Utilized Bootstrap for front-end
+  frameworks, PostgreSQL for database management, and AWS for cloud
+  services, ensuring high-performance web application delivery.
+• Championed DevOps practices, enhancing collaboration between
+  development and operations teams, and leveraged HTML5, relational
+  databases, and software architecture principles to ensure the delivery of
+  high-quality software solutions.
+
+Product Engineer
+Boxeyi.com LLC | Remote
+August 2020 - May 2022
+• Led the development of an innovative web application designed to
+  interface with IoT-connected screens, enabling dynamic advertisement
+  display based on real-time location data. This system significantly
+  enhanced the targeting and efficiency of advertising campaigns.
+• Utilized Figma to design intuitive layouts and workflows, and Trello for
+  task management, ensuring smooth project progression and effective
+  team collaboration.
+• Pioneered the automation of various company operations and
+  architected the Boxeyi Portal, a comprehensive management solution
+  that streamlined internal processes, including advertisement deployment,
+  driver management, and detailed customer reporting.
+• Key achievements and responsibilities included:
+  o Developing the Python Django web application from the ground
+    up, focusing on scalability and user experience.
+  o Creating a suite of dashboards for management, drivers, and
+    sales teams, enabling real-time monitoring and decision-making.
+  o Implementing advanced features such as real-time IoT device
+    tracking, data compression and visualization (heatmaps/routes),
+    automated email reporting, and a customer dashboard for
+    enhanced engagement and analytics.
+  o Spearheading the tech stack deployment, encompassing Python
+    and Django for backend development, HTML, Bootstrap,
+    JavaScript, and CSS for frontend design, and PostgreSQL for
+    database management.
+  o Innovating with Python machine learning algorithms for efficient
+    data compression, and setting up a robust production
+    environment using Gunicorn, Nginx, and Daphne.
+  o Leveraging Django channels and WebSockets for real-time
+    communication with IoT devices, ensuring seamless data
+    exchange and operational efficiency.
+• Technologies mastered include Django, Python, PostgreSQL, HTML5,
+  REST APIs, relational databases, API integration, software architecture,
+  AWS, and DevOps, underpinning a comprehensive web app
+  development and embedded systems expertise.
+
+INDEPENDENT PROJECTS & FREELANCE
+
+Freelance Django Developer
+Fiverr | Freelance
+May 2019 - May 2022
+• Successfully deployed over 20 high-traffic, scalable Django web
+  applications across various cloud platforms including AWS, Google
+  Cloud, and Digital Ocean, serving clients worldwide.
+• Managed complex deployment processes, setting up and configuring
+  PostgreSQL databases, and ensuring secure, efficient operations.
+• Demonstrated expertise in full-stack development by integrating React
+  applications and optimizing performance for high user volume.
+• Utilized a comprehensive tech stack for deployment and web server
+  management, including Gunicorn, Nginx, Daphne, Apache, and
+  RabbitMQ, to deliver robust, asynchronous web applications.
+• Continuously evaluated and optimized application performance, ensuring
+  high levels of user satisfaction and operational efficiency.
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+FAST-NUCES (National University of Computer and Emerging Sciences) | Lahore, Pakistan
+August 2018 – May 2022
+
+COMMUNICATION
+• Effective Communication: Consistently ensured clear, structured
+  communication across remote teams at OpenAI, Apple, Mistral AI,
+  Amazon, and Turing.
+• Global Collaboration: Coordinated with international contributors,
+  bridging time zones and cultural gaps to maintain project momentum and
+  alignment.
+• Remote Team Management: Leveraged async updates, regular check-
+  ins, and collaboration platforms to keep stakeholders informed and
+  teams connected—enabling timely and successful project delivery.
+
+LEADERSHIP
+• Team & Tech Leadership: Led cross-functional teams across major AI
+  projects with OpenAI, Apple, Mistral AI, Amazon, and Turing. Oversaw up
+  to 10 developers and annotators across time zones, consistently
+  delivering high-quality results in fast-paced, high-stakes environments.
+• Remote Execution: Successfully managed multiple global projects end-
+  to-end, leveraging tools like Slack, Notion, Trello, and Zoom to ensure
+  clear communication, smooth collaboration, and timely delivery.
+• Project Success: Spearheaded initiatives that improved LLM
+  performance, delivered structured evaluation datasets, and launched
+  model enhancements ahead of schedule—while maintaining alignment
+  with product and research goals.
+• Mentorship & Collaboration: Built strong mentoring systems, guided
+  junior contributors, and promoted best practices across data annotation,
+  evaluation, and model feedback—contributing to high team cohesion and
+  growth.
+
+REFERENCES
+References available upon request.

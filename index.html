@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hafiz Haseeb Ahmed - AI Engineer & Full-Stack Developer</title>
+    <meta name="description" content="AI Engineer and Full-Stack Developer with 5+ years experience at OpenAI, Apple, Mistral AI, and Amazon. Specializing in LLM training, Python development, and cutting-edge AI technologies.">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="keywords" content="AI Engineer, Full-Stack Developer, Python, Django, OpenAI, Apple, Amazon, Mistral AI, LLM Training, Machine Learning, Web Development, Remote Developer">
+    <meta name="author" content="Hafiz Haseeb Ahmed">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Hafiz Haseeb Ahmed - AI Engineer & Full-Stack Developer">
+    <meta property="og:description" content="5+ years experience at OpenAI, Apple, Mistral AI, and Amazon. Specializing in LLM training, Python development, and cutting-edge AI technologies.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://haseebahmed.dev">
+    <meta property="og:image" content="https://haseebahmed.dev/og-image.jpg">
+    <meta property="og:site_name" content="Hafiz Haseeb Ahmed Portfolio">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Hafiz Haseeb Ahmed - AI Engineer & Full-Stack Developer">
+    <meta name="twitter:description" content="5+ years experience at OpenAI, Apple, Mistral AI, and Amazon. Specializing in LLM training, Python development, and cutting-edge AI technologies.">
+    <meta name="twitter:image" content="https://haseebahmed.dev/og-image.jpg">
+    
+    <!-- Additional Meta Tags -->
+    <meta name="theme-color" content="#00d4ff">
+    <meta name="msapplication-TileColor" content="#0a0a0a">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://haseebahmed.dev">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="msapplication-TileColor" content="#0a0a0a">
+    <meta name="theme-color" content="#00d4ff">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- GSAP for animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Three.js for 3D effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- EmailJS for contact form -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Skip to content link for accessibility -->
+    <a href="#hero" class="skip-link">Skip to main content</a>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <span class="logo-text">HA</span>
+                <div class="logo-glow"></div>
+            </div>
+            <div class="loading-text">Loading Portfolio...</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">HA</span>
+                <div class="logo-glow"></div>
+            </div>
+            <div class="nav-menu">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#ai-showcase" class="nav-link">AI Showcase</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-controls">
+                <div class="language-toggle">
+                    <button id="language-toggle" class="language-btn">
+                        <i class="fas fa-globe"></i>
+                        <span class="current-lang">EN</span>
+                    </button>
+                    <div class="language-dropdown" id="language-dropdown">
+                        <div class="language-option" data-lang="en">
+                            <span class="flag">🇺🇸</span>
+                            <span>English</span>
+                        </div>
+                        <div class="language-option" data-lang="ar">
+                            <span class="flag">🇸🇦</span>
+                            <span>العربية</span>
+                        </div>
+                        <div class="language-option" data-lang="de">
+                            <span class="flag">🇩🇪</span>
+                            <span>Deutsch</span>
+                        </div>
+                        <div class="language-option" data-lang="zh">
+                            <span class="flag">🇨🇳</span>
+                            <span>中文</span>
+                        </div>
+                        <div class="language-option" data-lang="ja">
+                            <span class="flag">🇯🇵</span>
+                            <span>日本語</span>
+                        </div>
+                        <div class="language-option" data-lang="ko">
+                            <span class="flag">🇰🇷</span>
+                            <span>한국어</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="theme-toggle">
+                    <button id="theme-toggle" class="theme-btn">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero main-content">
+        <div class="hero-background">
+            <canvas id="neural-network"></canvas>
+            <div class="particles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">HAFIZ HASEEB</span>
+                    <span class="title-line">AHMED</span>
+                </h1>
+                <div class="hero-subtitle">
+                    <span class="typing-text">AI Engineer</span>
+                    <span class="typing-cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    Full-Stack Developer with 5+ years of experience building AI-powered applications
+                    at <span class="highlight">OpenAI</span>, <span class="highlight">Apple</span>, 
+                    <span class="highlight">Mistral AI</span>, and <span class="highlight">Amazon</span>
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="scrollToSection('experience')">
+                        <i class="fas fa-rocket"></i>
+                        View Experience
+                    </button>
+                    <button class="btn-download" onclick="downloadCV()">
+                        <i class="fas fa-download"></i>
+                        Download CV
+                    </button>
+                    <button class="btn-secondary" onclick="scrollToSection('contact')">
+                        <i class="fas fa-envelope"></i>
+                        Get In Touch
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-cards">
+                    <div class="card" data-company="OpenAI">
+                        <img class="brand-icon" src="https://cdn.simpleicons.org/openai/00d4ff" alt="OpenAI">
+                        <span>OpenAI</span>
+                    </div>
+                    <div class="card" data-company="Apple">
+                        <i class="fab fa-apple"></i>
+                        <span>Apple</span>
+                    </div>
+                    <div class="card" data-company="Amazon">
+                        <i class="fab fa-amazon"></i>
+                        <span>Amazon</span>
+                    </div>
+                    <div class="card" data-company="Mistral">
+                        <i class="fas fa-brain"></i>
+                        <span>Mistral AI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="about-card">
+                        <h3>AI-First Developer</h3>
+                        <p>A full-stack developer with more than five years of experience developing robust applications for high-volume businesses in an agile environment. A problem-solving team player with a can-do attitude and phenomenal communication skills.</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>Global Remote Expert</h3>
+                        <p>I have been working as a remote independent contractor with companies all over the globe, leading teams and delivering cutting-edge AI solutions that push the boundaries of what's possible.</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>Innovation Driver</h3>
+                        <p>Passionate about leveraging AI and machine learning to solve complex problems, with deep expertise in LLM training, prompt engineering, and building scalable web applications.</p>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">5+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">20+</div>
+                        <div class="stat-label">Projects Deployed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">4</div>
+                        <div class="stat-label">Major Tech Companies</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Remote Success</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Professional Experience</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="experience-timeline">
+                <div class="timeline-item" data-company="Amazon">
+                    <div class="timeline-marker">
+                        <i class="fab fa-amazon"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="job-header">
+                            <h3>Python Trainer</h3>
+                            <div class="company-info">
+                                <span class="company">Amazon SWE QA (via Turing)</span>
+                                <span class="location">Remote</span>
+                            </div>
+                            <div class="duration">January 2025 – Present</div>
+                        </div>
+                        <div class="job-description">
+                            <p>Building Amazon's internal evaluation datasets for testing large language models on real-world software engineering tasks. Shaping how models understand and respond to GitHub Discussions by curating high-quality technical questions and answers from complex repositories.</p>
+                            <ul class="achievements">
+                                <li>Consistently delivered well-structured, high-impact data that improved model reasoning, accuracy, and relevance</li>
+                                <li>Contributed to one of the most important QA pipelines at Turing, working closely with top experts</li>
+                                <li>Trusted to handle edge cases, difficult technical threads, and versioning challenges across thousands of repositories</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-company="Model Benchmarking">
+                    <div class="timeline-marker">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="job-header">
+                            <h3>Python Engineer</h3>
+                            <div class="company-info">
+                                <span class="company">Model Benchmarking (via Turing)</span>
+                                <span class="location">Remote</span>
+                            </div>
+                            <div class="duration">January 2025 – May 2025</div>
+                        </div>
+                        <div class="job-description">
+                            <p>Engineered detailed benchmarking tasks to compare the performance of different AI models on a wide range of programming and reasoning challenges. Crafted robust test suites, ideal answers, and performance rubrics to measure model accuracy, consistency, and logical correctness.</p>
+                            <ul class="achievements">
+                                <li>Developed edge-case scenarios and failure trajectories to push model limits</li>
+                                <li>Played a pivotal role in refining the benchmarking pipeline and curating gold-standard datasets</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-company="Apple">
+                    <div class="timeline-marker">
+                        <i class="fab fa-apple"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="job-header">
+                            <h3>Team Lead</h3>
+                            <div class="company-info">
+                                <span class="company">Apple (via Turing)</span>
+                                <span class="location">Remote</span>
+                            </div>
+                            <div class="duration">September 2024 – January 2025</div>
+                        </div>
+                        <div class="job-description">
+                            <p>Oversaw a team focused on evaluating and improving the output quality of Apple's internal LLM projects, including Apple Intelligence and developer tools. Authored ideal responses, corrected flawed outputs, and engineered nuanced test cases to guide model behavior.</p>
+                            <ul class="achievements">
+                                <li>Designed expert-level QA flows for rapid diagnosis and correction of failure modes</li>
+                                <li>Delivered model feedback that directly contributed to enhancements in Apple's AI model deployment readiness</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-company="Mistral">
+                    <div class="timeline-marker">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="job-header">
+                            <h3>Tech Lead</h3>
+                            <div class="company-info">
+                                <span class="company">Mistral AI (via Turing)</span>
+                                <span class="location">Remote</span>
+                            </div>
+                            <div class="duration">May 2024 – September 2024</div>
+                        </div>
+                        <div class="job-description">
+                            <p>Spearheaded AI training efforts at Mistral AI as Tech Lead, focusing on structured data generation, delivery, and evaluation pipelines. Led cross-functional efforts to define and collect taxonomies from domain researchers.</p>
+                            <ul class="achievements">
+                                <li>Produced client-ready datasets and ensured timely delivery with maintained QA</li>
+                                <li>Played a central role in transitioning from exploratory research to production-quality training datasets</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-company="OpenAI">
+                    <div class="timeline-marker">
+                        <img class="brand-icon" src="https://cdn.simpleicons.org/openai/00d4ff" alt="OpenAI">
+                    </div>
+                    <div class="timeline-content">
+                        <div class="job-header">
+                            <h3>Python Trainer</h3>
+                            <div class="company-info">
+                                <span class="company">OpenAI (via Turing)</span>
+                                <span class="location">Remote</span>
+                            </div>
+                            <div class="duration">August 2022 – April 2024</div>
+                        </div>
+                        <div class="job-description">
+                            <p>Spearheaded the training efforts for ChatGPT as part of the inaugural team of Python Trainers, playing a key role in the training before launch phase. Designed and executed structured training flows for ChatGPT in key domains.</p>
+                            <ul class="achievements">
+                                <li>Super Calculator Campaigns: Authored advanced numerical reasoning prompts and edge-case failure detections</li>
+                                <li>Plugin Ecosystem: Developed, tested, and iterated plugin interactions for diverse APIs</li>
+                                <li>Function Calling API: Crafted structured prompts to evaluate tool-augmented reasoning</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Extended Experience & Impact -->
+    <section id="other-experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Extended Experience & Impact</h2>
+                <div class="title-underline"></div>
+            </div>
+            <details class="other-exp">
+                <summary class="other-exp-summary">Explore more roles: Skill Evokers, Boxeyi, Freelance</summary>
+                <div class="experience-timeline">
+                    <div class="timeline-item" data-company="Skill Evokers">
+                        <div class="timeline-marker">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="job-header">
+                                <h3>Full Stack Django Developer</h3>
+                                <div class="company-info">
+                                    <span class="company">Skill Evokers</span>
+                                    <span class="location">Bahawalpur, Pakistan</span>
+                                </div>
+                                <div class="duration">May 2022 – May 2024</div>
+                            </div>
+                            <div class="job-description">
+                                <p>Spearheaded the design and implementation of robust, scalable systems across healthcare, education, HR, retail, and finance using Django and modern web tooling.</p>
+                                <ul class="achievements">
+                                    <li>Hospital Management System (NOH): Streamlined operations, patient management, appointments, and medical records.</li>
+                                    <li>School Management Systems (APS & Army Junior): Automated enrollment, attendance, grading, and staff management.</li>
+                                    <li>ERP Accounting System (DHA Firm): Integrated financial reporting, ledger management, and payroll.</li>
+                                    <li>HRM System: Deployed recruitment, employee data, leave, and performance evaluation workflows.</li>
+                                    <li>Point of Sale (POS): Improved inventory, sales workflow, and customer transaction efficiency.</li>
+                                    <li>Stack: Django, DRF, PostgreSQL/MySQL, Bootstrap, REST APIs; best practices for security and maintainability.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-company="Boxeyi">
+                        <div class="timeline-marker">
+                            <i class="fas fa-diagram-project"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="job-header">
+                                <h3>Director of Technologies and People</h3>
+                                <div class="company-info">
+                                    <span class="company">Boxeyi.com LLC</span>
+                                    <span class="location">Remote</span>
+                                </div>
+                                <div class="duration">May 2022 – February 2023</div>
+                            </div>
+                            <div class="job-description">
+                                <p>Led inception-to-delivery execution for an ad-tech platform while building scalable processes and a high-performing team.</p>
+                                <ul class="achievements">
+                                    <li>Initiated and managed the Xtriven app enabling vehicle-based advertising for local campaigns.</li>
+                                    <li>Established product/design/ops stack: Figma, Trello, and Cliq; improved cycle time and collaboration.</li>
+                                    <li>Hired and mentored developers; enforced engineering quality gates and delivery standards.</li>
+                                    <li>Stack: Django, Python 3, REST APIs, Bootstrap, PostgreSQL, AWS; DevOps with CI/CD best practices.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-company="Boxeyi">
+                        <div class="timeline-marker">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="job-header">
+                                <h3>Product Engineer</h3>
+                                <div class="company-info">
+                                    <span class="company">Boxeyi.com LLC</span>
+                                    <span class="location">Remote</span>
+                                </div>
+                                <div class="duration">August 2020 – May 2022</div>
+                            </div>
+                            <div class="job-description">
+                                <p>Built a web platform for IoT-connected screens with real-time, location-aware ad delivery and analytics.</p>
+                                <ul class="achievements">
+                                    <li>Real-time IoT tracking, route heatmaps, and live dashboards for drivers and sales teams.</li>
+                                    <li>Automation of company operations via the Boxeyi Portal (deployment, driver management, reporting).</li>
+                                    <li>Advanced features: ML-based data compression, automated email reporting, customer dashboards.</li>
+                                    <li>Stack: Django, Channels/WebSockets, PostgreSQL, HTML/Bootstrap/JS, Gunicorn/Nginx/Daphne.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-company="Freelance">
+                        <div class="timeline-marker">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="job-header">
+                                <h3>Freelance Django Developer</h3>
+                                <div class="company-info">
+                                    <span class="company">Fiverr</span>
+                                    <span class="location">Remote</span>
+                                </div>
+                                <div class="duration">May 2019 – May 2022</div>
+                            </div>
+                            <div class="job-description">
+                                <p>Delivered 20+ scalable Django applications deployed across AWS, GCP, and DigitalOcean with production readiness.</p>
+                                <ul class="achievements">
+                                    <li>Provisioned and secured PostgreSQL; implemented high-performance backends and React integrations.</li>
+                                    <li>Deployed with Gunicorn, Nginx, Daphne, and RabbitMQ for robust async workloads.</li>
+                                    <li>Continuously optimized performance and reliability to exceed client SLAs.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </details>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-code"></i>
+                        Languages
+                    </h3>
+                    <div class="skill-bubbles">
+                        <span class="skill-bubble" data-skill="Python">Python</span>
+                        <span class="skill-bubble" data-skill="JavaScript">JavaScript</span>
+                        <span class="skill-bubble" data-skill="TypeScript">TypeScript</span>
+                        <span class="skill-bubble" data-skill="HTML5">HTML5</span>
+                        <span class="skill-bubble" data-skill="CSS3">CSS3</span>
+                        <span class="skill-bubble" data-skill="SQL">SQL</span>
+                        <span class="skill-bubble" data-skill="Java">Java</span>
+                        <span class="skill-bubble" data-skill="C++">C++</span>
+                        <span class="skill-bubble" data-skill="Bash">Bash</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-layer-group"></i>
+                        Frameworks & Libraries
+                    </h3>
+                    <div class="skill-bubbles">
+                        <span class="skill-bubble" data-skill="Django">Django</span>
+                        <span class="skill-bubble" data-skill="React">React</span>
+                        <span class="skill-bubble" data-skill="Next.js">Next.js</span>
+                        <span class="skill-bubble" data-skill="Node.js">Node.js</span>
+                        <span class="skill-bubble" data-skill="FastAPI">FastAPI</span>
+                        <span class="skill-bubble" data-skill="PyTorch">PyTorch</span>
+                        <span class="skill-bubble" data-skill="TensorFlow">TensorFlow</span>
+                        <span class="skill-bubble" data-skill="Bootstrap">Bootstrap</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-database"></i>
+                        Databases & Cloud
+                    </h3>
+                    <div class="skill-bubbles">
+                        <span class="skill-bubble" data-skill="PostgreSQL">PostgreSQL</span>
+                        <span class="skill-bubble" data-skill="MySQL">MySQL</span>
+                        <span class="skill-bubble" data-skill="MongoDB">MongoDB</span>
+                        <span class="skill-bubble" data-skill="Redis">Redis</span>
+                        <span class="skill-bubble" data-skill="AWS">AWS</span>
+                        <span class="skill-bubble" data-skill="Google Cloud">Google Cloud</span>
+                        <span class="skill-bubble" data-skill="Docker">Docker</span>
+                        <span class="skill-bubble" data-skill="Kubernetes">Kubernetes</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-robot"></i>
+                        AI & LLM Tools
+                    </h3>
+                    <div class="skill-bubbles">
+                        <span class="skill-bubble" data-skill="OpenAI">OpenAI API</span>
+                        <span class="skill-bubble" data-skill="Claude">Claude API</span>
+                        <span class="skill-bubble" data-skill="Groq">Groq API</span>
+                        <span class="skill-bubble" data-skill="Hugging Face">Hugging Face</span>
+                        <span class="skill-bubble" data-skill="LangChain">LangChain</span>
+                        <span class="skill-bubble" data-skill="Prompt Engineering">Prompt Engineering</span>
+                        <span class="skill-bubble" data-skill="LLM Fine-tuning">LLM Fine-tuning</span>
+                        <span class="skill-bubble" data-skill="Model Evaluation">Model Evaluation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Notable Projects</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-project="hospital">
+                    <div class="project-header">
+                        <h3>Hospital Management System</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Bootstrap</span>
+                        </div>
+                    </div>
+                    <div class="project-description">
+                        <p>Developed a comprehensive platform for NOH (National Orthopedic and General Hospital) to streamline hospital operations, patient management, appointment scheduling, and medical records handling.</p>
+                    </div>
+                    <div class="project-features">
+                        <ul>
+                            <li>Patient Management System</li>
+                            <li>Appointment Scheduling</li>
+                            <li>Medical Records Handling</li>
+                            <li>Staff Management</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="school">
+                    <div class="project-header">
+                        <h3>School Management Systems</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                    </div>
+                    <div class="project-description">
+                        <p>Engineered two distinct management systems for Army Public School and Army Junior Public School to automate academic and administrative processes.</p>
+                    </div>
+                    <div class="project-features">
+                        <ul>
+                            <li>Student Enrollment System</li>
+                            <li>Attendance Tracking</li>
+                            <li>Grading System</li>
+                            <li>Staff Management</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="erp">
+                    <div class="project-header">
+                        <h3>ERP Accounting System</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">REST API</span>
+                        </div>
+                    </div>
+                    <div class="project-description">
+                        <p>Implemented a comprehensive ERP system tailored for accounting processes, integrating financial reporting, ledger management, and payroll systems.</p>
+                    </div>
+                    <div class="project-features">
+                        <ul>
+                            <li>Financial Reporting</li>
+                            <li>Ledger Management</li>
+                            <li>Payroll Systems</li>
+                            <li>Invoice Management</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="xtriven">
+                    <div class="project-header">
+                        <h3>Xtriven App Platform</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">IoT</span>
+                            <span class="tech-tag">WebSockets</span>
+                        </div>
+                    </div>
+                    <div class="project-description">
+                        <p>Led the development of a pioneering platform designed to empower drivers by enabling them to increase earnings through vehicle-based advertising.</p>
+                    </div>
+                    <div class="project-features">
+                        <ul>
+                            <li>IoT Device Integration</li>
+                            <li>Real-time Tracking</li>
+                            <li>Advertisement Management</li>
+                            <li>Driver Dashboard</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Showcase Section -->
+    <section id="ai-showcase" class="ai-showcase">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">AI Assistant Analysis</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="ai-chat-container">
+                <div class="ai-chat-header">
+                    <div class="ai-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="ai-info">
+                        <h3>AI Assistant</h3>
+                        <span class="ai-status">Analyzing Profile...</span>
+                    </div>
+                </div>
+                <div class="ai-chat-messages">
+                    <div class="message ai-message">
+                        <div class="message-content">
+                            <p>Analyzing Hafiz Haseeb Ahmed's professional profile...</p>
+                        </div>
+                    </div>
+                    <div class="message ai-message">
+                        <div class="message-content">
+                            <p><strong>Profile Analysis Complete:</strong></p>
+                            <p>This developer demonstrates exceptional expertise in AI and machine learning, with direct experience training and improving large language models at major tech companies. Their technical stack spans full-stack development with a strong focus on Python, Django, and modern AI frameworks.</p>
+                        </div>
+                    </div>
+                    <div class="message ai-message">
+                        <div class="message-content">
+                            <p><strong>Key Strengths Identified:</strong></p>
+                            <ul>
+                                <li>5+ years of experience with cutting-edge AI technologies</li>
+                                <li>Direct involvement in ChatGPT training and development</li>
+                                <li>Leadership experience at Apple, Mistral AI, and Amazon</li>
+                                <li>Strong full-stack development capabilities</li>
+                                <li>Proven track record of remote team management</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="message ai-message">
+                        <div class="message-content">
+                            <p><strong>Recommendation:</strong> This candidate would be an excellent fit for senior AI engineering roles, technical leadership positions, or specialized LLM development teams. Their unique combination of AI expertise and full-stack development skills makes them highly valuable in the current market.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="ai-chat-input">
+                    <input type="text" placeholder="Ask about Haseeb's experience..." id="ai-input">
+                    <button id="ai-send">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>haseeb.ahmed1111@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p>+923046472005</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <p>Bahawalpur, Punjab, Pakistan</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" id="submit-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            <span class="btn-text">Send Message</span>
+                        </button>
+                        <div class="form-status" id="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2025 Hafiz Haseeb Ahmed. All rights reserved.</p>
+                    <p>Built with AI-powered development tools and modern web technologies.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#hero">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

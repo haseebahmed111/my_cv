@@ -1,0 +1,22 @@
+{
+  "name": "Hafiz Haseeb Ahmed - AI Engineer Portfolio",
+  "short_name": "Haseeb Ahmed",
+  "description": "AI Engineer and Full-Stack Developer with 5+ years experience at OpenAI, Apple, Mistral AI, and Amazon",
+  "icons": [
+    {
+      "src": "favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#00d4ff",
+  "background_color": "#0a0a0a",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/"
+}
