@@ -44,10 +44,6 @@ pids
 .env.test.local
 .env.production.local
 
-# Personal configuration files
-config.js
-personal-info.js
-
 # Temporary files
 *.tmp
 *.temp

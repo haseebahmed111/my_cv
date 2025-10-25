@@ -159,8 +159,8 @@ Advanced scroll-triggered animations:
 ## 📞 Contact
 
 **Hafiz Haseeb Ahmed**
-- Email: your-email@example.com
-- Phone: your-phone-number
+- Email: haseeb.ahmed1111@gmail.com
+- Phone: +923046472005
 - Location: Bahawalpur, Punjab, Pakistan
 
 ## 📄 License

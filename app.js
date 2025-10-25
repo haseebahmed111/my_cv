@@ -1057,7 +1057,7 @@ class PortfolioApp {
             'experience': 'Haseeb has 5+ years of experience working with major tech companies including OpenAI, Apple, Mistral AI, and Amazon. He specializes in AI training, full-stack development, and remote team leadership.',
             'projects': 'Haseeb has built numerous projects including hospital management systems, school management systems, ERP solutions, and IoT-based advertising platforms. All projects are production-ready and scalable.',
             'skills': 'Haseeb\'s technical skills include Python, JavaScript, Django, React, PostgreSQL, AWS, and various AI/ML frameworks. He also has expertise in prompt engineering and LLM fine-tuning.',
-            'contact': 'You can reach Haseeb at your-email@example.com or your-phone-number. He is based in Your City, Country and works remotely with global teams.'
+            'contact': 'You can reach Haseeb at haseeb.ahmed1111@gmail.com or +923046472005. He is based in Bahawalpur, Pakistan and works remotely with global teams.'
         };
 
         const addMessage = (content, isUser = false) => {
